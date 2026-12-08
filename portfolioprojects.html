@@ -53,13 +53,16 @@
   <!-- Page CSS -->
   <link href="css/globalheader.css" rel="stylesheet">
   <link href="css/portfolioprojects.css" rel="stylesheet">
+  <link href="css/theme.css" rel="stylesheet">
 
   <!-- Page JS -->
   <script src="js/nav.js" defer></script>
-
-  <audio id="bgMusic" src="audio/1.mp3" loop></audio>
+  <script src="js/shield.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index,follow,noai,noimageai">
 </head>
-    <body onclick="playMusic()">
+    <body>
       <!-- Google Tag Manager (noscript) -->
        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K2PR3LW4"
         height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -164,8 +167,8 @@
         <h3 id="lightboxTitle"></h3>
         <p id="lightboxDesc"></p>
         <div class="lightbox-meta">
-          <a href="#" id="lightboxCode" class="lightbox-link" target="_blank">Code <i class="bi bi-code-slash"></i></a>
-          <a href="#" id="lightboxLink" class="lightbox-link" target="_blank">Link <i class="bi bi-box-arrow-up-right"></i></a>
+          <a href="#" id="lightboxCode" class="lightbox-link" target="_blank" rel="noopener noreferrer">Code <i class="bi bi-code-slash"></i></a>
+          <a href="#" id="lightboxLink" class="lightbox-link" target="_blank" rel="noopener noreferrer">Link <i class="bi bi-box-arrow-up-right"></i></a>
         </div>
       </div>
     </div>

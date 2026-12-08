@@ -53,13 +53,16 @@
   <!-- Page CSS -->
   <link href="css/globalheader.css" rel="stylesheet">
   <link href="css/services.css" rel="stylesheet">
+  <link href="css/theme.css" rel="stylesheet">
 
   <!-- Page JS -->
   <script src="js/nav.js" defer></script>
-
-  <audio id="bgMusic" src="audio/1.mp3" loop></audio>
+  <script src="js/shield.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index,follow,noai,noimageai">
 </head>
-    <body onclick="playMusic()">
+    <body>
       <!-- Google Tag Manager (noscript) -->
        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K2PR3LW4"
         height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -143,7 +146,7 @@
 
     <div class="service-modal-footer">
       <span class="service-modal-price">Starting from <strong id="serviceModalPrice"></strong></span>
-      <a href="#" id="serviceModalHire" class="service-hire-btn" target="_blank">Hire Now</a>
+      <a href="#" id="serviceModalHire" class="service-hire-btn" target="_blank" rel="noopener noreferrer">Hire Now</a>
     </div>
   </div>
 </div>
@@ -168,7 +171,7 @@
     { title: "Telegram", img: "img/platform/telegram.png", desc: "Reach out to me on Telegram for quick questions or inquiries.", link: "https://t.me/Sabinaya_Sapkota" },
     { title: "LinkedIn", img: "img/platform/linkedin.png", desc: "Connect with me on LinkedIn for professional inquiries.", link: "https://www.linkedin.com/in/sabinaya-sapkota" },
     { title: "Discord", img: "img/platform/discord.png", desc: "Message me on Discord to discuss a project.", link: "https://discord.com/users/935789656497348618" },
-    { title: "Email", img: "img/platform/email.png", desc: "Send me an email for detailed inquiries or proposals.", link: "mailto:sabinayasapkota1@gmail.com" },
+    { title: "Email", img: "img/platform/email.png", desc: "Send me an email for detailed inquiries or proposals.", link: "mailto:c2FiaW5heWFzYXBrb3RhMUBnbWFpbC5jb20=#b64" },
     { title: "WhatsApp", img: "img/platform/whatsapp.png", desc: "Chat with me on WhatsApp for quick questions or inquiries.", link: "https://wa.me/9779860248820" },
     { title: "Instagram", img: "img/platform/instagram.png", desc: "DM me on Instagram for quick questions or inquiries.", link: "https://www.instagram.com/Sabinaya_Sapkota" },
     { title: "X(formerly Twitter)", img: "img/platform/X.png", desc: "Reach out via X (formerly Twitter) for updates and inquiries.", link: "https://twitter.com/SabinayaSapkota" },
@@ -202,7 +205,7 @@
       <img src="${p.img}" alt="${p.title}">
       <h1>${p.title}</h1>
       <p>${p.desc}</p>
-      <a href="${p.link}" class="platform-open-btn" ${sameTab ? '' : 'target="_blank"'}>Open Link</a>
+      <a href="${p.link}" class="platform-open-btn" ${sameTab ? '' : 'target="_blank" rel="noopener noreferrer"'}>Open Link</a>
     `;
    return card;
   }
